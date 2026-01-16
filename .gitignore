@@ -10,3 +10,6 @@ terraform.tfstate
 terraform.tfstate.backup
 init.tf
 vendor/
+ssl_certificate.tf
+terraform_debug.log
+.terraform.lock.hcl
